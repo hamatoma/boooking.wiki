@@ -12,7 +12,7 @@ php artisan ui bootstrap --auth
 dbtool create-db-and-user lrv$PROJ $PROJ "$PASSW"
 sed -i -e "s/DB_DATABASE=.*/DB_DATABASE=lrv$PROJ/" \
   -e "s/DB_USERNAME=.*/DB_USERNAME=$PROJ/" \
-  -e "s/DB_PASSWORD=.*/DB_USERNAME=$PASSWD/" .env
+  -e "s/DB_PASSWORD=.*/DB_PASSWORD=$PASSWD/" .env
 
 M_HOST=mail.gmx.net
 M_PORT=587
@@ -25,4 +25,23 @@ sed -i -e "s/MAIL_MAILER=.*/MAIL_MAILER=smtp/" \
   -e "s/MAIL_PASSWORD=.*/MAIL_PASSWORD=$M_PW/" \
   -e "s/MAIL_ENCRYPTION=.*/MAIL_ENCRYPTION=STARTTLS/" \
   -e "s/MAIL_FROM_ADDRESS=.*/MAIL_FROM_ADDRESS=\"$M_USER\"/" .env
+```
+
+# Bootstap5
+Wir verwenden die CSS-Sammlung Bootstrap5:
+
+- app\Providers\AppServiceProvider.php
+```
+use Illuminate\Pagination\Paginator;
+public function boot()
+{
+    Paginator::useBootstrapFive();
+}
+```
+
+# Installation Laravel-Breeze (Authentifizierung)
+```
+composer require laravel/breeze --dev
+php artisan breeze:install blade
+php artisan migrate
 ```
