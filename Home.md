@@ -1,5 +1,5 @@
 # Willkommen zum Boooking Wiki.
 
-* [Protokoll Entstehung](Creation)
+* [Protokoll Entstehung](Entstehung)
 
 
