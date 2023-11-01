@@ -65,5 +65,15 @@ cd $BASE_LARAKNIFE/scripts
 cd ../../boooking/tools
 cd ../../boooking/tools
 ./laraknife-tool.sh build-links
-
 ```
+
+- routes/web.php
+```
+Route::get('/sproperty-index', [SPropertyController::class, 'viewIndex']);
+Route::get('/sproperty-create', [SPropertyController::class, 'viewCreate']);
+Route::post('/sproperty-index', [SPropertyController::class, 'index']);
+Route::post('/sproperty-create', [SPropertyController::class, 'create']);
+Route::post('/sproperty-edit', [SPropertyController::class, 'edit']);
+Route::post('/sproperty-delete', [SPropertyController::class, 'delete']);
+```
+
