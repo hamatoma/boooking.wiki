@@ -6,7 +6,7 @@
 PROJ=boooking
 PASSW=topsecret
 BASE=/home/ws/php/$PROJ
-cd $(basename $BASE)
+cd $(dirname $BASE)
 composer create-project laravel/laravel $PROJ
 cd $BASE
 composer require laravel/ui
