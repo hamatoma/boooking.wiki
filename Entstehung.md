@@ -41,6 +41,14 @@ public function boot()
     Paginator::useBootstrapFive();
 }
 ```
+## Installation der Icons
+```
+npm install bootstrap-icons --save-dev
+```
+- resources\sass\app.scss
+```
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+```
 
 # Installation Laravel-Breeze (Authentifizierung)
 ```
