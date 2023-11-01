@@ -33,7 +33,7 @@ sed -i -e "s/MAIL_MAILER=.*/MAIL_MAILER=smtp/" \
 # Bootstap5
 Wir verwenden die CSS-Sammlung Bootstrap5:
 
-- app\Providers\AppServiceProvider.php
+- app/Providers/AppServiceProvider.php
 ```
 use Illuminate\Pagination\Paginator;
 public function boot()
@@ -45,7 +45,7 @@ public function boot()
 ```
 npm install bootstrap-icons --save-dev
 ```
-- resources\sass\app.scss
+- resources/sass/app.scss
 ```
 @import 'bootstrap-icons/font/bootstrap-icons.css';
 ```
