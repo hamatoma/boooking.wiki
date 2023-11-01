@@ -15,7 +15,7 @@ php artisan ui bootstrap --auth
 dbtool create-db-and-user lrv$PROJ $PROJ "$PASSW"
 sed -i -e "s/DB_DATABASE=.*/DB_DATABASE=lrv$PROJ/" \
   -e "s/DB_USERNAME=.*/DB_USERNAME=$PROJ/" \
-  -e "s/DB_PASSWORD=.*/DB_PASSWORD=$PASSWD/" .env
+  -e "s/DB_PASSWORD=.*/DB_PASSWORD=$PASSW/" .env
 
 M_HOST=mail.gmx.net
 M_PORT=587
