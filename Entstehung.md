@@ -63,7 +63,6 @@ BASE_LARAKNIFE=/home/ws/php/laraknife
 cd $BASE_LARAKNIFE/scripts
 ./laraknife-tool.sh install boooking
 cd ../../boooking/tools
-cd ../../boooking/tools
 ./laraknife-tool.sh build-links
 ```
 
