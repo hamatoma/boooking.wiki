@@ -63,9 +63,20 @@ cd ../../boooking/tools
 ```
 Route::get('/sproperty-index', [SPropertyController::class, 'viewIndex']);
 Route::get('/sproperty-create', [SPropertyController::class, 'viewCreate']);
+Route::get('/sproperty-edit/{sproperty}', [SPropertyController::class, 'viewEdit']);
+Route::get('/sproperty-delete/{sproperty}', [SPropertyController::class, 'viewDelete']);
 Route::post('/sproperty-index', [SPropertyController::class, 'index']);
-Route::post('/sproperty-create', [SPropertyController::class, 'create']);
-Route::post('/sproperty-edit', [SPropertyController::class, 'edit']);
-Route::post('/sproperty-delete', [SPropertyController::class, 'delete']);
+Route::put('/sproperty-create/{sproperty}', [SPropertyController::class, 'create']);
+Route::put('/sproperty-edit/{sproperty}', [SPropertyController::class, 'edit']);
+Route::delete('/sproperty-delete/{sproperty}', [SPropertyController::class, 'delete']);
+```
+
+# Erzeugen
+
+```
+php artisan migrate
+npm install
+npm run build
+php artisan serve
 ```
 
