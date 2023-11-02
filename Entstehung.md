@@ -50,13 +50,6 @@ npm install bootstrap-icons --save-dev
 @import 'bootstrap-icons/font/bootstrap-icons.css';
 ```
 
-# Installation Laravel-Breeze (Authentifizierung)
-```
-composer require laravel/breeze --dev
-php artisan breeze:install blade
-php artisan migrate
-```
-
 # Installation laraknife
 ```
 BASE_LARAKNIFE=/home/ws/php/laraknife
